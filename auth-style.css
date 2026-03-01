@@ -1,0 +1,76 @@
+:root {
+    --fb-blue: #0866FF;
+    --fb-bg: #F0F2F5;
+    --fb-green: #42b72a;
+}
+
+body {
+    background-color: var(--fb-bg);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.auth-wrapper {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.fb-logo {
+    color: var(--fb-blue);
+    font-size: 3.8rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.fb-tagline {
+    font-size: 1.7rem;
+    max-width: 500px;
+    line-height: 1.2;
+}
+
+.auth-card {
+    width: 400px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.form-slide-container {
+    display: flex;
+    width: 200%;
+    transition: transform 0.5s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+}
+
+.auth-card.show-signup .form-slide-container {
+    transform: translateX(-50%);
+}
+
+.panel {
+    width: 50%;
+    padding: 25px;
+}
+
+.btn-login {
+    background: var(--fb-blue);
+    font-weight: 700;
+    padding: 12px;
+}
+
+.btn-signup {
+    background: var(--fb-green);
+    color: white;
+    font-weight: 700;
+    padding: 10px 20px;
+}
+
+#loader {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: white;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}

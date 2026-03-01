@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="home-style.css">
+</head>
+<body>
+    <nav class="fb-navbar fixed-top">
+        <div class="nav-left">
+            <i class="fa-brands fa-facebook fb-logo-icon"></i>
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        
+        <div class="nav-center">
+            <div class="nav-tab active" data-tooltip="Home"><i class="fa-solid fa-house"></i></div>
+            <div class="nav-tab" data-tooltip="Friends"><i class="fa-solid fa-user-group"></i></div>
+            <div class="nav-tab" data-tooltip="Watch"><i class="fa-solid fa-tv"></i></div>
+            <div class="nav-tab" data-tooltip="Marketplace"><i class="fa-solid fa-store"></i></div>
+        </div>
+
+        <div class="nav-right">
+            <div class="circle-icon"><i class="fa-solid fa-grid-2"></i></div>
+            <div class="circle-icon"><i class="fa-brands fa-facebook-messenger"></i></div>
+            <div class="circle-icon"><i class="fa-solid fa-bell"></i></div>
+            <div class="profile-pic">
+                <img src="https://ui-avatars.com/api/?name=Admin&background=0866FF&color=fff" alt="Profile">
+            </div>
+        </div>
+    </nav>
+
+    <main class="fb-main-grid">
+        <aside class="sidebar-left">
+            <div class="sidebar-row">
+                <img src="https://ui-avatars.com/api/?name=Admin&background=0866FF&color=fff" class="row-img">
+                <span class="row-text fw-bold">Administrator</span>
+            </div>
+            <div class="sidebar-row"><i class="fa-solid fa-user-group text-primary"></i> <span class="row-text">Friends</span></div>
+            <div class="sidebar-row"><i class="fa-solid fa-clock text-primary"></i> <span class="row-text">Memories</span></div>
+            <div class="sidebar-row"><i class="fa-solid fa-bookmark" style="color: #c026d3;"></i> <span class="row-text">Saved</span></div>
+            <div class="sidebar-row"><i class="fa-solid fa-users text-primary"></i> <span class="row-text">Groups</span></div>
+            <hr class="sidebar-divider">
+        </aside>
+
+        <section class="feed-center">
+            <div class="fb-card create-post">
+                <div class="post-top">
+                    <img src="https://ui-avatars.com/api/?name=Admin" class="row-img">
+                    <div class="post-input-trigger">What's on your mind, Admin?</div>
+                </div>
+                <div class="post-bottom">
+                    <div class="action-item"><i class="fa-solid fa-video text-danger"></i> Live Video</div>
+                    <div class="action-item"><i class="fa-solid fa-image text-success"></i> Photo/Video</div>
+                    <div class="action-item"><i class="fa-solid fa-face-smile text-warning"></i> Feeling</div>
+                </div>
+            </div>
+
+            <div class="fb-card post">
+                <div class="post-header">
+                    <img src="https://ui-avatars.com/api/?name=UX+Engineer" class="row-img">
+                    <div class="post-meta">
+                        <span class="poster-name">UX Design Lead</span>
+                        <span class="post-time">12h · <i class="fa-solid fa-earth-americas"></i></span>
+                    </div>
+                    <i class="fa-solid fa-ellipsis post-options"></i>
+                </div>
+                <div class="post-body">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </div>
+                <img src="https://picsum.photos/800/600?random=1" class="post-img">
+                <div class="post-stats">
+                    <span class="likes-count"><i class="fa-solid fa-thumbs-up text-primary"></i> 42</span>
+                    <span class="comments-count">12 comments</span>
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn"><i class="fa-regular fa-thumbs-up"></i> Like</button>
+                    <button class="action-btn"><i class="fa-regular fa-comment"></i> Comment</button>
+                    <button class="action-btn"><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="sidebar-header">
+                <span>Contacts</span>
+                <div class="header-icons">
+                    <i class="fa-solid fa-video"></i>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+            </div>
+            <div class="sidebar-row">
+                <div class="contact-status active">
+                    <img src="https://ui-avatars.com/api/?name=Sarah" class="row-img">
+                </div>
+                <span class="row-text">Sarah Jenkins</span>
+            </div>
+            <div class="sidebar-row">
+                <div class="contact-status"><img src="https://ui-avatars.com/api/?name=Mark" class="row-img"></div>
+                <span class="row-text">Mark Zuckerberg</span>
+            </div>
+        </aside>
+    </main>
+
+    <script src="home-script.js"></script>
+</body>
+</html>
